@@ -1,0 +1,1796 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Доставка по России — Ozon, СДЭК, Почта | Viki_women_style</title>
+  <meta name="description" content="Доставка заказов Viki_women_style по всей России: Ozon, СДЭК, Почта России и самовывоз в Ноябрьске. Сроки по регионам, способы получения и ответы на вопросы." />
+  <meta property="og:title" content="Доставка по России — Ozon, СДЭК, Почта | Viki_women_style" />
+  <meta property="og:description" content="Отправляем заказы из Ноябрьска Ozon, СДЭК и Почтой России. Сроки по регионам, самовывоз и ответы на вопросы." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <style>
+    @font-face {
+      font-family: "Involve";
+      src: url("assets/fonts/Involve-VF.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg: #ffffff;
+      --paper: #f3f2ef;
+      --paper-2: #f8f7f4;
+      --ink: #111111;
+      --ink-soft: #1d2523;
+      --muted: #676767;
+      --line: #deddd9;
+      --line-dark: #111111;
+      --accent: #e75a7c;
+      --font: "Involve", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      --outer: clamp(20px, 3.4vw, 48px);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body.menu-open { overflow: hidden; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, select, input { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    ::selection { background: var(--ink); color: #fff; }
+
+    .container { width: 100%; max-width: 1500px; margin-inline: auto; padding-inline: var(--outer); }
+    section[id], #top { scroll-margin-top: 90px; }
+
+    .skip-link {
+      position: fixed; left: 16px; top: -100px; z-index: 200;
+      background: var(--ink); color: #fff; padding: 12px 18px;
+      font-size: 10px; letter-spacing: .16em; text-transform: uppercase;
+      transition: top .2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+
+    h1, h2, h3, p, dl, dd { margin: 0; }
+    h1, h2, h3 {
+      font-weight: 400;
+      line-height: 1.02;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+    h2 { font-size: clamp(1.75rem, 3.4vw, 3.3rem); }
+    h3 { font-size: 1rem; font-weight: 500; letter-spacing: .1em; }
+
+    .kicker, .index, .section-note, .meta-label {
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      width: fit-content;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--ink);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      transition: color .2s ease, border-color .2s ease, gap .2s ease;
+    }
+    .text-link span { font-size: 13px; line-height: 1; }
+    .text-link:hover { color: var(--muted); border-color: var(--muted); gap: 16px; }
+    .text-link.muted { color: var(--muted); border-color: var(--line); }
+    .text-link.muted:hover { color: var(--ink); border-color: var(--ink); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 52px;
+      padding: 0 22px;
+      border: 1px solid var(--ink);
+      border-radius: 1px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      transition: background .22s ease, color .22s ease;
+    }
+    .btn span { font-size: 14px; line-height: 1; }
+    .btn:hover { background: transparent; color: var(--ink); }
+    .btn-outline { background: transparent; color: var(--ink); }
+    .btn-outline:hover { background: var(--ink); color: #fff; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+
+    /* Header */
+    .site-head { background: var(--bg); }
+    .topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      padding: 9px var(--outer);
+      border-bottom: 1px solid var(--line);
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .topline a { transition: color .2s ease; }
+    .topline a:hover { color: var(--ink); }
+    .topline-contacts { display: inline-flex; align-items: center; gap: 18px; }
+
+    .nav-row {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 24px;
+      height: 82px;
+      padding-inline: var(--outer);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .nav-left, .nav-right { display: flex; align-items: center; gap: 26px; }
+    .nav-right { justify-content: flex-end; }
+    .nav-left a, .nav-right a, .menu-trigger {
+      position: relative;
+      padding: 4px 0;
+      border: 0;
+      background: none;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      transition: color .2s ease;
+    }
+    .nav-left a::after, .nav-right a::after, .menu-trigger::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 100%; height: 1px;
+      background: var(--ink);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .22s ease;
+    }
+    .nav-left a:hover::after, .nav-right a:hover::after, .menu-trigger:hover::after { transform: scaleX(1); }
+    .menu-trigger { display: none; }
+
+    .wordmark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .wordmark img { height: 27px; width: auto; }
+
+    /* Fullscreen menu */
+    .menu-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      padding: 20px var(--outer) 30px;
+      background: var(--bg);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .3s ease, visibility .3s ease;
+    }
+    .menu-overlay.open { opacity: 1; visibility: visible; }
+    .menu-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .menu-close {
+      border: 0;
+      background: none;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+      margin-top: 10px;
+    }
+    .menu-links a {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: clamp(1.5rem, 6vw, 2.4rem);
+      font-weight: 400;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .menu-links a span { font-size: 9px; letter-spacing: .18em; color: var(--muted); }
+    .menu-foot {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 24px;
+      font-size: 9px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .menu-foot a { color: var(--ink); }
+
+    /* Hero */
+    .hero { padding-top: clamp(28px, 4vw, 56px); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      gap: clamp(28px, 4.2vw, 64px);
+      align-items: stretch;
+    }
+    .hero-copy { display: flex; flex-direction: column; padding-top: 6px; }
+    .hero-copy h1 {
+      margin-top: 26px;
+      font-size: clamp(3rem, 7vw, 7.2rem);
+      line-height: 1.16;
+      letter-spacing: -.015em;
+    }
+    .hero-text {
+      max-width: 38ch;
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 26px;
+      margin-top: auto;
+      padding-top: 44px;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 560px;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--paper);
+      isolation: isolate;
+    }
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(0,0,0,.26), transparent 17%, transparent 76%, rgba(0,0,0,.34));
+    }
+    .visual-meta {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: #fff;
+      text-shadow: 0 1px 10px rgba(0,0,0,.3);
+    }
+    .visual-meta.top { top: 18px; }
+    .visual-meta.bottom { bottom: 18px; flex-wrap: wrap; gap: 6px 14px; }
+    .media-toggle {
+      appearance: none;
+      min-height: 28px;
+      padding: 5px 10px;
+      border: 1px solid rgba(255,255,255,.55);
+      background: rgba(17,17,17,.24);
+      color: #fff;
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      backdrop-filter: blur(6px);
+      transition: background .2s ease, border-color .2s ease;
+    }
+    .media-toggle:hover { background: rgba(17,17,17,.52); border-color: #fff; }
+    .vertical-label {
+      position: absolute;
+      top: 50%;
+      z-index: 2;
+      writing-mode: vertical-rl;
+      padding: 9px 6px;
+      background: rgba(248,247,244,.92);
+      font-size: 7.5px;
+      font-weight: 500;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .vertical-label.left { left: 12px; transform: translateY(-50%) rotate(180deg); }
+    .vertical-label.right { right: 12px; transform: translateY(-50%); }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      margin-top: clamp(32px, 4vw, 56px);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-meta > div {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 18px 24px;
+      border-right: 1px solid var(--line);
+    }
+    .hero-meta > div:first-child { padding-left: 0; }
+    .hero-meta > div:last-child { border-right: 0; }
+    .hero-meta strong {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    /* Sections */
+    .section { padding: clamp(64px, 8vw, 110px) 0; border-top: 1px solid var(--line); }
+    .section-head {
+      display: grid;
+      grid-template-columns: 64px 1fr 300px;
+      gap: 24px;
+      align-items: start;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-head .index { padding-top: 9px; }
+    .section-head h2 { max-width: 18ch; }
+    .section-note { justify-self: end; max-width: 260px; text-align: right; line-height: 1.7; padding-top: 9px; }
+
+    /* Methods */
+    .methods {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--line);
+    }
+    .method {
+      display: flex;
+      flex-direction: column;
+      padding: 34px 34px 38px;
+      border-right: 1px solid var(--line);
+    }
+    .method:first-child { padding-left: 0; }
+    .method:last-child { border-right: 0; padding-right: 0; }
+    .method-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .method h3 { margin-top: clamp(42px, 5vw, 72px); }
+    .method p { margin-top: 16px; max-width: 34ch; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .method dl { margin-top: auto; padding-top: 32px; }
+    .method dl > div {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+    }
+    .method dt {
+      font-size: 8.5px;
+      font-weight: 500;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .method dd {
+      font-size: 8.5px;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-align: right;
+    }
+    .method-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      align-self: flex-start;
+      margin-top: 14px;
+      padding: 8px 0 4px;
+      border-bottom: 1px solid var(--line);
+      font-size: 8.5px;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      transition: border-color .2s ease;
+    }
+    .method-link span { color: var(--muted); }
+    .method-link:hover { border-color: var(--ink); }
+
+    /* Calculator */
+    .calc {
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      border-bottom: 1px solid var(--line);
+    }
+    .calc-form {
+      padding: 42px 48px 42px 0;
+      border-right: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+    .field { margin-bottom: 34px; }
+    .field > label, .field-label {
+      display: block;
+      margin-bottom: 14px;
+      font-size: 8.5px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .select-wrap { position: relative; }
+    .select-wrap::after {
+      content: "";
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      width: 7px;
+      height: 7px;
+      border-right: 1px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+      transform: translateY(-70%) rotate(45deg);
+      pointer-events: none;
+    }
+    select {
+      width: 100%;
+      padding: 13px 34px 13px 0;
+      border: 0;
+      border-bottom: 1px solid var(--ink);
+      border-radius: 0;
+      background: transparent;
+      appearance: none;
+      -webkit-appearance: none;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    select:focus { outline: none; border-bottom-color: var(--ink); }
+    .method-toggle { display: flex; flex-wrap: wrap; gap: 28px; }
+    .method-toggle button {
+      padding: 0 0 8px;
+      border: 0;
+      border-bottom: 1px solid transparent;
+      background: none;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color .2s ease, border-color .2s ease;
+    }
+    .method-toggle button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+    .method-toggle button:hover { color: var(--ink); }
+    .calc-form .btn { width: 100%; margin-top: 4px; }
+    .form-note {
+      margin-top: 16px;
+      max-width: 46ch;
+      font-size: 9.5px;
+      line-height: 1.7;
+      letter-spacing: .02em;
+      color: var(--muted);
+    }
+
+    .calc-result {
+      display: flex;
+      flex-direction: column;
+      min-height: 430px;
+      padding: 42px 0 42px 48px;
+    }
+    .result-label { font-size: 8.5px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+    .result-region {
+      margin-top: 14px;
+      min-height: 1.3em;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .result-days {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .result-days strong {
+      font-size: clamp(4.6rem, 9vw, 8.4rem);
+      font-weight: 400;
+      line-height: .8;
+      letter-spacing: -.04em;
+    }
+    .result-days span { font-size: 9px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+    .result-method {
+      margin-top: 18px;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .result-cost { margin-top: auto; padding-top: 26px; border-top: 1px solid var(--line); }
+    .result-cost strong { display: block; font-size: 10px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+    .result-cost span { display: block; margin-top: 6px; max-width: 38ch; font-size: 9.5px; line-height: 1.7; color: var(--muted); }
+    .result-ext {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      align-self: flex-start;
+      margin-top: 14px;
+      padding: 8px 0 4px;
+      border-bottom: 1px solid var(--line);
+      font-size: 8.5px;
+      font-weight: 500;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      transition: border-color .2s ease;
+    }
+    .result-ext span { color: var(--muted); }
+    .result-ext:hover { border-color: var(--ink); }
+    .calc-result .btn { margin-top: 24px; width: 100%; }
+
+    /* Region index */
+    .region-table { border-bottom: 1px solid var(--line); }
+    .region-row {
+      display: grid;
+      grid-template-columns: 64px 1.6fr .55fr .55fr .55fr;
+      gap: 24px;
+      align-items: start;
+      padding: 21px 0;
+      border-bottom: 1px solid var(--line);
+      transition: background .2s ease;
+    }
+    .region-row:last-child { border-bottom: 0; }
+    .region-row:not(.region-head):hover { background: var(--paper-2); }
+    .region-head {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .region-row .num { font-size: 9px; letter-spacing: .14em; color: var(--muted); padding-top: 2px; }
+    .region-name strong {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      line-height: 1.5;
+    }
+    .region-name em {
+      display: block;
+      margin-top: 6px;
+      max-width: 70ch;
+      font-style: normal;
+      font-size: 10px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .region-days {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      padding-top: 2px;
+    }
+    .table-note {
+      margin-top: 22px;
+      max-width: 70ch;
+      font-size: 9.5px;
+      line-height: 1.75;
+      color: var(--muted);
+    }
+
+    /* Steps */
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .step {
+      padding: 24px 28px 0 0;
+      border-top: 1px solid var(--ink);
+      margin-right: 28px;
+    }
+    .step:last-child { margin-right: 0; padding-right: 0; }
+    .step .num { font-size: 9px; letter-spacing: .18em; color: var(--muted); }
+    .step h3 { margin-top: 58px; font-size: 13px; }
+    .step p { margin-top: 12px; max-width: 28ch; font-size: 11px; line-height: 1.8; color: var(--muted); }
+
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.45fr;
+      gap: clamp(36px, 6vw, 90px);
+      align-items: start;
+      border-bottom: 1px solid var(--line);
+    }
+    .faq-intro { position: sticky; top: 118px; padding-bottom: 40px; }
+    .faq-intro h2 { max-width: 9ch; }
+    .faq-intro p { margin-top: 22px; max-width: 34ch; font-size: 11px; line-height: 1.8; color: var(--muted); }
+    .faq-intro .text-link { margin-top: 28px; }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-item:first-child { border-top: 1px solid var(--line); }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 20px 0;
+      list-style: none;
+      cursor: pointer;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      line-height: 1.5;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-plus { position: relative; width: 14px; height: 14px; flex: none; }
+    .faq-plus::before, .faq-plus::after {
+      content: "";
+      position: absolute;
+      top: 50%; left: 50%;
+      background: var(--ink);
+      transform: translate(-50%, -50%);
+      transition: transform .22s ease, opacity .22s ease;
+    }
+    .faq-plus::before { width: 12px; height: 1px; }
+    .faq-plus::after { width: 1px; height: 12px; }
+    .faq-item[open] .faq-plus::after { transform: translate(-50%, -50%) rotate(90deg); opacity: 0; }
+    .faq-answer { padding: 0 38px 22px 0; }
+    .faq-answer p { max-width: 62ch; font-size: 11px; line-height: 1.8; color: var(--muted); }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: clamp(36px, 7vw, 100px);
+      align-items: start;
+      border-bottom: 1px solid var(--line);
+    }
+    .contact-copy h2 { font-size: clamp(2.3rem, 5.6vw, 5.4rem); max-width: 10ch; }
+    .contact-copy p { margin-top: 24px; max-width: 38ch; font-size: 11px; line-height: 1.8; color: var(--muted); }
+    .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; margin-top: 32px; }
+    .contact-info { padding-bottom: 40px; }
+    .contact-row {
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      gap: 20px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+    }
+    .contact-row:last-child { border-bottom: 1px solid var(--line); }
+    .contact-row dt { font-size: 8px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
+    .contact-row dd { font-size: 11px; font-weight: 500; letter-spacing: .06em; line-height: 1.65; }
+    .contact-row dd span { display: block; margin-top: 3px; font-size: 9.5px; font-weight: 400; letter-spacing: .02em; color: var(--muted); }
+    .contact-row dd a { border-bottom: 1px solid var(--line); transition: border-color .2s ease; }
+    .contact-row dd a:hover { border-color: var(--ink); }
+
+    /* Photo band */
+    .lookbook { padding-top: clamp(30px, 4.5vw, 64px); }
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(12px, 1.6vw, 24px);
+      align-items: start;
+    }
+    .look { margin: 0; }
+    .look:nth-child(2), .look:nth-child(4) { margin-top: clamp(24px, 4vw, 58px); }
+    .look-media {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: var(--paper);
+    }
+    .look-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .7s ease;
+    }
+    .look:hover .look-media img { transform: scale(1.025); }
+    /* Footer */
+    .footer { padding-top: 54px; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1.8fr;
+      gap: 48px;
+      padding-bottom: 48px;
+    }
+    .footer-brand { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+    .footer-brand img { width: auto; height: 26px; }
+    .footer-brand p { max-width: 30ch; font-size: 10px; line-height: 1.8; color: var(--muted); }
+    .footer-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .footer-col h3 {
+      margin-bottom: 16px;
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: .2em;
+      color: var(--muted);
+    }
+    .footer-col a, .footer-col span {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      line-height: 1.5;
+    }
+    .footer-col a { padding: 5px 0; margin-bottom: 2px; }
+    .footer-col a:hover { color: var(--muted); }
+    .footer-legal {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+      font-size: 8px;
+      line-height: 1.6;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .footer-legal span:last-child { max-width: 52ch; text-align: right; }
+    .footer-wordmark {
+      margin-top: 4px;
+      padding: 20px 0 16px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: clamp(2.1rem, 8.35vw, 9rem);
+      font-weight: 400;
+      line-height: .8;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* Reveal */
+    .reveal { opacity: 0; transform: translateY(10px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 1180px) {
+      .nav-left, .nav-right { gap: 18px; }
+      .nav-left a:nth-child(3), .nav-right a:nth-child(2) { display: none; }
+      .section-head { grid-template-columns: 52px 1fr 240px; }
+      .method { padding-inline: 24px; }
+      .calc-form { padding-right: 34px; }
+      .calc-result { padding-left: 34px; }
+    }
+
+    @media (max-width: 960px) {
+      .topline span:first-child { display: none; }
+      .nav-row { grid-template-columns: 1fr auto 1fr; height: 72px; }
+      .nav-left { display: none; }
+      .wordmark { grid-column: 2; }
+      .nav-right { grid-column: 3; }
+      .nav-right a { display: none; }
+      .menu-trigger { display: inline-flex; align-items: center; gap: 8px; }
+      .menu-trigger::before { content: ""; width: 14px; height: 1px; background: currentColor; box-shadow: 0 4px 0 currentColor; }
+      .wordmark img { height: 23px; }
+
+      .hero-grid { grid-template-columns: 1fr; gap: 34px; }
+      .hero-copy { padding-top: 0; }
+      .hero-copy h1 { font-size: clamp(3.4rem, 11vw, 6rem); }
+      .hero-text { max-width: 52ch; }
+      .hero-actions { padding-top: 32px; }
+      .hero-visual { min-height: 0; aspect-ratio: 4 / 5; }
+      .lookbook-grid { grid-template-columns: repeat(2, 1fr); gap: 26px 12px; }
+      .look:nth-child(2), .look:nth-child(4) { margin-top: 30px; }
+      .hero-meta { grid-template-columns: 1fr 1fr; }
+      .hero-meta > div:nth-child(2) { border-right: 0; }
+      .hero-meta > div:nth-child(3) { padding-left: 0; border-top: 1px solid var(--line); }
+      .hero-meta > div:nth-child(4) { border-top: 1px solid var(--line); }
+
+      .section-head { grid-template-columns: 40px 1fr; gap: 16px; }
+      .section-note { grid-column: 2; justify-self: start; text-align: left; padding-top: 0; margin-top: 8px; }
+      .section-head h2 { max-width: none; }
+
+      .methods { grid-template-columns: 1fr; }
+      .method { padding: 28px 0 32px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .method:last-child { border-bottom: 0; }
+      .method h3 { margin-top: 28px; }
+      .method dl { padding-top: 24px; }
+
+      .calc { grid-template-columns: 1fr; }
+      .calc-form { padding: 34px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+      .calc-result { padding: 34px 0; min-height: 360px; }
+
+      .region-row { grid-template-columns: 40px 1.5fr .55fr .55fr .55fr; gap: 14px; }
+
+      .steps { grid-template-columns: 1fr 1fr; }
+      .step { margin-right: 24px; margin-bottom: 36px; }
+      .step:nth-child(2) { margin-right: 0; }
+      .step h3 { margin-top: 36px; }
+
+      .faq-grid { grid-template-columns: 1fr; gap: 34px; }
+      .faq-intro { position: static; padding-bottom: 0; }
+      .faq-intro h2 { max-width: none; }
+
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-info { padding-bottom: 0; }
+      .contact-copy h2 { max-width: none; }
+
+      .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
+
+    @media (max-width: 600px) {
+      .topline { font-size: 7px; letter-spacing: .16em; }
+      .nav-row { height: 66px; }
+      .wordmark img { height: 20px; }
+
+      .hero-copy h1 { font-size: clamp(2.7rem, 13.2vw, 4.2rem); }
+      .hero-text { font-size: 11.5px; }
+      .hero-actions { flex-direction: column; align-items: flex-start; gap: 18px; }
+      .hero-visual { aspect-ratio: 4 / 5; }
+      .visual-meta { left: 14px; right: 14px; font-size: 7px; letter-spacing: .16em; }
+      .visual-meta.top { top: 14px; }
+      .visual-meta.bottom { bottom: 14px; }
+      .vertical-label { display: none; }
+      .lookbook-grid { gap: 22px 10px; }
+      .look:nth-child(2), .look:nth-child(4) { margin-top: 0; }
+      .hero-meta > div { padding: 14px 16px; }
+      .hero-meta > div:first-child, .hero-meta > div:nth-child(3) { padding-left: 0; }
+      .hero-meta > div:nth-child(2), .hero-meta > div:nth-child(4) { padding-right: 0; }
+
+      .section-head { grid-template-columns: 28px 1fr; gap: 12px; }
+      .section-head .index { padding-top: 6px; }
+      .section-head h2 { font-size: clamp(1.55rem, 7.4vw, 2.2rem); }
+      .section-note { font-size: 8px; }
+
+      .method-top { font-size: 8px; }
+      .method h3 { font-size: 14px; }
+
+      .result-days strong { font-size: clamp(4rem, 19vw, 5.6rem); }
+      .result-region { min-height: 0; }
+
+      .region-head { display: none; }
+      .region-row { grid-template-columns: 28px 1fr; gap: 12px; padding: 17px 0; }
+      .region-row .num { grid-row: 1 / 3; }
+      .region-name { grid-column: 2; }
+      .region-days { grid-column: 2; font-size: 8.5px; }
+      .region-days:nth-of-type(3)::before { content: "OZON — "; color: var(--muted); }
+      .region-days:nth-of-type(4)::before { content: "СДЭК — "; color: var(--muted); }
+      .region-days:nth-of-type(5)::before { content: "ПОЧТА — "; color: var(--muted); }
+
+      .steps { grid-template-columns: 1fr; }
+      .step { margin-right: 0; margin-bottom: 30px; }
+      .step h3 { margin-top: 24px; }
+
+      .faq-item summary { font-size: 9.5px; letter-spacing: .06em; }
+      .faq-answer { padding-right: 0; }
+
+      .contact-row { grid-template-columns: 82px 1fr; gap: 14px; }
+      .contact-copy h2 { font-size: clamp(2rem, 10.5vw, 3rem); }
+      .contact-actions { flex-direction: column; align-items: flex-start; gap: 18px; }
+      .contact-actions .btn { width: 100%; }
+
+      .footer-cols { grid-template-columns: 1fr 1fr; gap: 26px; }
+      .footer-legal { flex-direction: column; gap: 8px; }
+      .footer-legal span:last-child { text-align: left; }
+      .footer-wordmark { font-size: 8.1vw; padding: 16px 0 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-head" id="top">
+    <div class="topline">
+      <span>Доставка по всей России</span>
+      <span>Ozon · СДЭК · Почта России · Самовывоз</span>
+      <span class="topline-contacts"><a href="https://vk.me/viki_women_style89" target="_blank" rel="noopener">ВКонтакте ↗</a><a href="tel:+79320505470">+7 932 050-54-70</a></span>
+    </div>
+
+    <div class="nav-row">
+      <nav class="nav-left" aria-label="Основная навигация">
+        <a href="#delivery">Доставка</a>
+        <a href="#regions">Регионы</a>
+        <a href="#calculator">Расчёт</a>
+      </nav>
+
+      <a class="wordmark" href="#top" aria-label="Viki Women Style — на главную">
+        <img src="assets/logo-mark.png" alt="Viki Women Style" />
+      </a>
+
+      <div class="nav-right">
+        <a href="#order">Как заказать</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menu" aria-hidden="true">
+    <div class="menu-top">
+      <span class="wordmark"><img src="assets/logo-mark.png" alt="Viki Women Style" /></span>
+      <button class="menu-close" type="button">Закрыть ×</button>
+    </div>
+    <nav class="menu-links" aria-label="Мобильная навигация">
+      <a href="#delivery">Доставка <span>01</span></a>
+      <a href="#calculator">Расчёт <span>02</span></a>
+      <a href="#regions">Регионы <span>03</span></a>
+      <a href="#order">Как заказать <span>04</span></a>
+      <a href="#faq">Вопросы <span>05</span></a>
+      <a href="#contacts">Контакты <span>06</span></a>
+    </nav>
+    <div class="menu-foot">
+      <span>Ноябрьск · Советская, 18А</span>
+      <span><a href="https://vk.me/viki_women_style89" target="_blank" rel="noopener">ВКонтакте ↗</a> · <a href="tel:+79320505470">+7 932 050-54-70</a></span>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top-hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Для подписчиков / 3,1K</p>
+            <h1>Доставка<br>по всей<br>России</h1>
+            <p class="hero-text">
+              Отправляем заказы из Ноябрьска Ozon, СДЭК и Почтой России. Собираем посылку
+              после подтверждения, присылаем трек-номер и остаёмся на связи до получения.
+            </p>
+            <div class="hero-actions">
+              <a class="text-link" href="#calculator">Рассчитать срок <span>→</span></a>
+              <a class="text-link muted" href="#delivery">Способы получения</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Видео из бутика Viki Women Style">
+            <video class="hero-media" id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/media/lookbook-poster.jpg" aria-hidden="true">
+              <source src="assets/media/lookbook.mp4" type="video/mp4" />
+            </video>
+            <div class="visual-meta top">
+              <span>VIKI / SS'26</span>
+              <button class="media-toggle" id="media-toggle" type="button" aria-label="Остановить видео">Пауза</button>
+            </div>
+            <div class="visual-meta bottom"><span>Ozon</span><span>СДЭК</span><span>Почта</span><span>Самовывоз</span></div>
+            <span class="vertical-label left" aria-hidden="true">Made in Turkey</span>
+            <span class="vertical-label right" aria-hidden="true">Noyabrsk → Russia</span>
+          </div>
+        </div>
+
+        <div class="hero-meta">
+          <div><span class="meta-label">Подписчики</span><strong>3,1K</strong></div>
+          <div><span class="meta-label">Доставка</span><strong>Ozon · СДЭК</strong></div>
+          <div><span class="meta-label">Отправка</span><strong>Ноябрьск</strong></div>
+          <div><span class="meta-label">География</span><strong>Вся Россия</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTO BAND -->
+    <section class="lookbook" id="lookbook" aria-label="Фотографии Viki Women Style">
+      <div class="container">
+        <div class="lookbook-grid">
+          <div class="look reveal">
+            <div class="look-media"><img src="assets/photos/look-01.jpg" alt="" width="1200" height="1600" loading="lazy" /></div>
+          </div>
+          <div class="look reveal">
+            <div class="look-media"><img src="assets/photos/look-02.jpg" alt="" width="1185" height="1600" loading="lazy" /></div>
+          </div>
+          <div class="look reveal">
+            <div class="look-media"><img src="assets/photos/look-03.jpg" alt="" width="1200" height="1600" loading="lazy" /></div>
+          </div>
+          <div class="look reveal">
+            <div class="look-media"><img src="assets/photos/look-04.jpg" alt="" width="1043" height="1600" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODS -->
+    <section class="section" id="delivery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="index">01</span>
+          <h2>Способы получения</h2>
+          <p class="section-note">Выберите удобный — детали подтвердим в переписке</p>
+        </div>
+
+        <div class="methods">
+          <article class="method reveal">
+            <div class="method-top"><span>01</span><span>По России</span></div>
+            <h3>Ozon Доставка</h3>
+            <p>До пункта выдачи Ozon или курьером до двери. Отслеживание посылки — в приложении Ozon.</p>
+            <dl>
+              <div><dt>Срок</dt><dd>От 2 дней</dd></div>
+              <div><dt>Стоимость</dt><dd>По тарифу</dd></div>
+              <div><dt>Формат</dt><dd>ПВЗ Ozon / курьер</dd></div>
+            </dl>
+            <a class="method-link" href="https://docs.ozon.ru/common/dostavka/stoimost-dostavki/" target="_blank" rel="noopener">Стоимость на Ozon <span>↗</span></a>
+          </article>
+
+          <article class="method reveal">
+            <div class="method-top"><span>02</span><span>По России</span></div>
+            <h3>СДЭК</h3>
+            <p>До пункта выдачи или курьером до двери. Быстро и с отслеживанием на каждом этапе.</p>
+            <dl>
+              <div><dt>Срок</dt><dd>От 2 дней</dd></div>
+              <div><dt>Стоимость</dt><dd>По тарифу</dd></div>
+              <div><dt>Формат</dt><dd>ПВЗ / курьер</dd></div>
+            </dl>
+            <a class="method-link" href="https://www.cdek.ru/ru/calculate" target="_blank" rel="noopener">Калькулятор СДЭК <span>↗</span></a>
+          </article>
+
+          <article class="method reveal">
+            <div class="method-top"><span>03</span><span>По России</span></div>
+            <h3>Почта России</h3>
+            <p>До ближайшего отделения по всей стране. Подходит для небольших городов и сёл.</p>
+            <dl>
+              <div><dt>Срок</dt><dd>От 3 дней</dd></div>
+              <div><dt>Стоимость</dt><dd>По тарифу</dd></div>
+              <div><dt>Формат</dt><dd>До отделения</dd></div>
+            </dl>
+            <a class="method-link" href="https://www.pochta.ru/shipment?type=PARCEL" target="_blank" rel="noopener">Калькулятор Почты <span>↗</span></a>
+          </article>
+
+          <article class="method reveal">
+            <div class="method-top"><span>04</span><span>Ноябрьск</span></div>
+            <h3>Забрать в бутике</h3>
+            <p>ТЦ «NAZCA», 2 этаж. Заберите заказ и оцените посадку на месте.</p>
+            <dl>
+              <div><dt>Срок</dt><dd>0–1 день</dd></div>
+              <div><dt>Стоимость</dt><dd>Бесплатно</dd></div>
+              <div><dt>Адрес</dt><dd>Советская, 18А</dd></div>
+            </dl>
+            <a class="method-link" href="https://yandex.ru/maps/?text=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%2C%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2018%D0%90%2C%20NAZCA" target="_blank" rel="noopener">Маршрут в картах <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="index">02</span>
+          <h2>Расчёт доставки</h2>
+          <p class="section-note">Выберите регион и способ — покажем ориентировочный срок</p>
+        </div>
+
+        <div class="calc reveal">
+          <form class="calc-form" id="calc-form" novalidate>
+            <div class="field">
+              <label for="region">Регион получения</label>
+              <div class="select-wrap">
+                <select id="region" name="region" required>
+                  <option value="" disabled selected>Выберите регион</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Способ получения</span>
+              <div class="method-toggle" role="group" aria-label="Способ получения">
+                <button type="button" data-method="ozon" aria-pressed="true">Ozon</button>
+                <button type="button" data-method="sdek" aria-pressed="false">СДЭК</button>
+                <button type="button" data-method="post" aria-pressed="false">Почта России</button>
+              </div>
+            </div>
+
+            <button class="btn" type="submit">Показать условия <span>→</span></button>
+            <p class="form-note">Сроки указаны с момента отправки. Точную стоимость назовём во ВКонтакте — она зависит от города, веса и тарифа. Сверить тариф можно в калькуляторе перевозчика.</p>
+          </form>
+
+          <div class="calc-result" aria-live="polite">
+            <p class="result-label">Ваш расчёт</p>
+            <p class="result-region" id="result-region">Выберите регион</p>
+            <div class="result-days">
+              <strong id="result-days">—</strong>
+              <span id="result-days-unit">дней</span>
+            </div>
+            <p class="result-method" id="result-method">Ozon Доставка / ПВЗ или курьер</p>
+            <div class="result-cost">
+              <strong id="result-cost">По тарифу Ozon</strong>
+              <span id="result-cost-note">Выберите регион и способ получения — покажем срок. Стоимость подтвердим в переписке.</span>
+            </div>
+            <a class="result-ext" id="result-ext" href="https://docs.ozon.ru/common/dostavka/stoimost-dostavki/" target="_blank" rel="noopener">Стоимость на сайте Ozon <span>↗</span></a>
+            <a class="btn btn-outline" id="result-cta" href="https://vk.me/viki_women_style89" target="_blank" rel="noopener">Уточнить стоимость <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGIONS -->
+    <section class="section" id="regions">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="index">03</span>
+          <h2>Сроки по регионам</h2>
+          <p class="section-note">Ориентировочно, с момента отправки из Ноябрьска</p>
+        </div>
+
+        <div class="region-table reveal">
+          <div class="region-row region-head">
+            <span>№</span>
+            <span>Регион</span>
+            <span>Ozon</span>
+            <span>СДЭК</span>
+            <span>Почта</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">01</span>
+            <span class="region-name"><strong>Ноябрьск и ЯНАО</strong><em>Салехард, Новый Уренгой, Надым, Губкинский, Муравленко, Тарко-Сале и другие города округа</em></span>
+            <span class="region-days">1–3 дня</span>
+            <span class="region-days">1–3 дня</span>
+            <span class="region-days">2–5 дней</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">02</span>
+            <span class="region-name"><strong>ХМАО и Тюменская область</strong><em>Сургут, Нижневартовск, Ханты-Мансийск, Тюмень, Тобольск, Ишим и другие города</em></span>
+            <span class="region-days">2–4 дня</span>
+            <span class="region-days">1–3 дня</span>
+            <span class="region-days">2–5 дней</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">03</span>
+            <span class="region-name"><strong>Урал</strong><em>Свердловская, Челябинская, Курганская, Оренбургская области, Пермский край, Башкортостан, Удмуртия</em></span>
+            <span class="region-days">3–5 дней</span>
+            <span class="region-days">3–5 дней</span>
+            <span class="region-days">4–7 дней</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">04</span>
+            <span class="region-name"><strong>Сибирь</strong><em>Омская, Новосибирская, Томская, Кемеровская, Иркутская области, Алтайский и Красноярский края, Алтай, Хакасия, Тыва, Бурятия, Забайкалье</em></span>
+            <span class="region-days">4–7 дней</span>
+            <span class="region-days">3–6 дней</span>
+            <span class="region-days">5–9 дней</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">05</span>
+            <span class="region-name"><strong>Центральная Россия</strong><em>Москва и Московская область, Смоленская, Тверская, Калужская, Тульская, Рязанская, Владимирская, Ивановская, Костромская, Ярославская, Нижегородская и соседние области</em></span>
+            <span class="region-days">4–7 дней</span>
+            <span class="region-days">4–7 дней</span>
+            <span class="region-days">6–10 дней</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">06</span>
+            <span class="region-name"><strong>Северо-Запад</strong><em>Санкт-Петербург и Ленинградская область, Карелия, Мурманская, Архангельская, Вологодская, Новгородская, Псковская, Калининградская области, Ненецкий АО, Коми</em></span>
+            <span class="region-days">5–8 дней</span>
+            <span class="region-days">5–8 дней</span>
+            <span class="region-days">7–12 дней</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">07</span>
+            <span class="region-name"><strong>Юг и Северный Кавказ</strong><em>Краснодарский и Ставропольский края, Ростовская, Волгоградская, Астраханская области, Крым, Севастополь, республики Северного Кавказа</em></span>
+            <span class="region-days">5–8 дней</span>
+            <span class="region-days">5–8 дней</span>
+            <span class="region-days">7–12 дней</span>
+          </div>
+
+          <div class="region-row">
+            <span class="num">08</span>
+            <span class="region-name"><strong>Дальний Восток</strong><em>Приморский и Хабаровский края, Амурская, Сахалинская, Магаданская области, Камчатка, Якутия, Еврейская АО, Чукотка</em></span>
+            <span class="region-days">7–14 дней</span>
+            <span class="region-days">7–14 дней</span>
+            <span class="region-days">10–18 дней</span>
+          </div>
+        </div>
+
+        <p class="table-note">
+          Сроки Ozon, СДЭК и Почты России ориентировочные: точная дата зависит от населённого пункта
+          и загруженности службы доставки. Не нашли свой город? Напишите во ВКонтакте или позвоните — проверим возможность доставки.
+        </p>
+      </div>
+    </section>
+
+    <!-- ORDER -->
+    <section class="section" id="order">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="index">04</span>
+          <h2>Как заказать</h2>
+          <p class="section-note">Всё общение — ВКонтакте или по телефону</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="num">01</span>
+            <h3>Напишите</h3>
+            <p>Пришлите фото или ссылку на модель, размер и город получения.</p>
+          </div>
+          <div class="step reveal">
+            <span class="num">02</span>
+            <h3>Подтвердим</h3>
+            <p>Проверим наличие, согласуем способ доставки и итоговую стоимость.</p>
+          </div>
+          <div class="step reveal">
+            <span class="num">03</span>
+            <h3>Оплатите</h3>
+            <p>После подтверждения оплатите заказ удобным способом — детали уточним в переписке.</p>
+          </div>
+          <div class="step reveal">
+            <span class="num">04</span>
+            <h3>Получите</h3>
+            <p>Соберём и отправим Ozon, СДЭК или Почтой России, пришлём трек-номер.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="index">05</span>
+          <h2>Вопросы</h2>
+          <p class="section-note">Коротко о том, что спрашивают чаще всего</p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-intro reveal">
+            <h2>Коротко<br>о важном</h2>
+            <p>Если ответа нет — напишите нам. Подскажем по наличию, размерам и доставке.</p>
+            <a class="text-link" href="https://vk.me/viki_women_style89" target="_blank" rel="noopener">Задать вопрос <span>→</span></a>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item" open>
+              <summary>Отправляете через Ozon?<span class="faq-plus" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Да, Ozon Доставка — один из основных способов. Отправляем до пункта выдачи Ozon или курьером; также доступны СДЭК и Почта России. Удобный способ и тариф согласуем в переписке.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Сколько стоит доставка?<span class="faq-plus" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Стоимость рассчитывается по тарифам Ozon, СДЭК или Почты России и зависит от региона, веса и выбранного способа. Точную сумму называем в сообщениях ВКонтакте после подтверждения заказа.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Как быстро отправите заказ?<span class="faq-plus" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Собираем посылку после подтверждения и оплаты. Обычно отправка происходит в течение 1–2 рабочих дней; в период распродаж или праздников срок может увеличиться — предупредим заранее.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Можно ли примерить перед покупкой?<span class="faq-plus" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Да, в бутике в Ноябрьске: ТЦ «NAZCA», 2 этаж, ул. Советская, 18А. Приходите в удобное время до 19:00 — поможем с размером и покажем модели.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Как отследить посылку?<span class="faq-plus" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>После отправки пришлём трек-номер во ВКонтакте. Статус можно отслеживать в приложении Ozon, на сайте СДЭК или Почты России.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Доставляете ли за пределы России?<span class="faq-plus" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Сейчас отправляем заказы по России. Если вы находитесь в другой стране, напишите нам — обсудим возможность отправки индивидуально.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Что делать, если размер не подошёл?<span class="faq-plus" aria-hidden="true"></span></summary>
+              <div class="faq-answer"><p>Напишите нам во ВКонтакте или позвоните, расскажите ситуацию — поможем подобрать другой размер или оформить возврат по правилам магазина и законодательству РФ.</p></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="index">06</span>
+          <h2>Контакты</h2>
+          <p class="section-note">Ответим и поможем с выбором</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <h2>Напишите нам</h2>
+            <p>Подскажем по наличию, размерам и доставке. Стоимость доставки уточним в сообщениях ВКонтакте или по телефону <a href="tel:+79320505470" style="border-bottom:1px solid var(--line)">+7 932 050-54-70</a>.</p>
+            <div class="contact-actions">
+              <a class="btn" href="https://vk.me/viki_women_style89" target="_blank" rel="noopener">Написать во ВКонтакте <span>→</span></a>
+              <a class="text-link" href="tel:+79320505470" target="_blank" rel="noopener">Позвонить <span>→</span></a>
+            </div>
+          </div>
+
+          <dl class="contact-info reveal">
+            <div class="contact-row">
+              <dt>Бутик</dt>
+              <dd><a href="https://yandex.ru/maps/?text=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%2C%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2018%D0%90%2C%20NAZCA" target="_blank" rel="noopener">Ноябрьск, Советская, 18А</a><span>ТЦ «NAZCA», 2 этаж · ежедневно до 19:00</span></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Телефон</dt>
+              <dd><a href="tel:+79320505470">+7 932 050-54-70</a><span>Звонок или сообщение в мессенджере</span></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Сообщения</dt>
+              <dd><a href="https://vk.me/viki_women_style89" target="_blank" rel="noopener">vk.me/viki_women_style89</a><span>Написать в личные сообщения ВКонтакте</span></dd>
+            </div>
+            <div class="contact-row">
+              <dt>ВКонтакте</dt>
+              <dd><a href="https://vk.ru/viki_women_style89" target="_blank" rel="noopener">vk.ru/viki_women_style89</a><span>Стоимость доставки и заказы</span></dd>
+            </div>
+            <div class="contact-row">
+              <dt>График</dt>
+              <dd>Ежедневно до 19:00<span>График может меняться — уточните во ВКонтакте или по телефону</span></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Доставка</dt>
+              <dd>Ozon · СДЭК · Почта России<span>Отправляем по всей России из Ноябрьска</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo-mark.png" alt="Viki Women Style" />
+          <p>Viki_women_style — женская одежда из Турции. Бутик в Ноябрьске, доставка Ozon, СДЭК и Почтой России по всей стране.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>Навигация</h3>
+            <a href="#delivery">Доставка</a>
+            <a href="#calculator">Расчёт</a>
+            <a href="#regions">Регионы</a>
+          </div>
+          <div class="footer-col">
+            <h3>Помощь</h3>
+            <a href="#order">Как заказать</a>
+            <a href="#faq">Вопросы</a>
+            <a href="#contacts">Контакты</a>
+          </div>
+          <div class="footer-col">
+            <h3>Связь</h3>
+            <a href="https://vk.me/viki_women_style89" target="_blank" rel="noopener">ВКонтакте</a>
+            <a href="https://vk.ru/viki_women_style89" target="_blank" rel="noopener">ВКонтакте</a>
+            <a href="tel:+79320505470">+7 932 050-54-70</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> Viki_women_style · Ноябрьск</span>
+        <span>Информация на странице не является публичной офертой. Сроки и стоимость уточняйте во ВКонтакте или по телефону.</span>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">Viki Women Style</div>
+    </div>
+  </footer>
+
+  <script>
+    const REGION_GROUPS = [
+      {
+        label: 'Ноябрьск — самовывоз',
+        pickup: true,
+        regions: ['Ноябрьск (самовывоз из бутика)']
+      },
+      {
+        label: 'ЯНАО и Тюменская область',
+        ozon: [1, 3],
+        sdek: [1, 3],
+        post: [2, 5],
+        regions: [
+          'Ямало-Ненецкий автономный округ',
+          'Ханты-Мансийский автономный округ — Югра',
+          'Тюменская область'
+        ]
+      },
+      {
+        label: 'Урал',
+        ozon: [3, 5],
+        sdek: [3, 5],
+        post: [4, 7],
+        regions: [
+          'Свердловская область',
+          'Челябинская область',
+          'Курганская область',
+          'Оренбургская область',
+          'Пермский край',
+          'Республика Башкортостан',
+          'Удмуртская Республика'
+        ]
+      },
+      {
+        label: 'Сибирь',
+        ozon: [4, 7],
+        sdek: [3, 6],
+        post: [5, 9],
+        regions: [
+          'Омская область',
+          'Новосибирская область',
+          'Томская область',
+          'Кемеровская область — Кузбасс',
+          'Алтайский край',
+          'Республика Алтай',
+          'Красноярский край',
+          'Республика Хакасия',
+          'Республика Тыва',
+          'Иркутская область',
+          'Республика Бурятия',
+          'Забайкальский край'
+        ]
+      },
+      {
+        label: 'Центральная Россия',
+        ozon: [4, 7],
+        sdek: [4, 7],
+        post: [6, 10],
+        regions: [
+          'Москва',
+          'Московская область',
+          'Смоленская область',
+          'Тверская область',
+          'Калужская область',
+          'Тульская область',
+          'Рязанская область',
+          'Владимирская область',
+          'Ивановская область',
+          'Костромская область',
+          'Ярославская область',
+          'Нижегородская область',
+          'Орловская область',
+          'Брянская область',
+          'Курская область',
+          'Белгородская область',
+          'Липецкая область',
+          'Тамбовская область',
+          'Воронежская область',
+          'Пензенская область',
+          'Саратовская область',
+          'Самарская область',
+          'Ульяновская область',
+          'Кировская область',
+          'Республика Мордовия',
+          'Республика Марий Эл',
+          'Чувашская Республика',
+          'Республика Татарстан'
+        ]
+      },
+      {
+        label: 'Северо-Запад',
+        ozon: [5, 8],
+        sdek: [5, 8],
+        post: [7, 12],
+        regions: [
+          'Санкт-Петербург',
+          'Ленинградская область',
+          'Республика Карелия',
+          'Мурманская область',
+          'Архангельская область',
+          'Вологодская область',
+          'Новгородская область',
+          'Псковская область',
+          'Калининградская область',
+          'Ненецкий автономный округ',
+          'Республика Коми'
+        ]
+      },
+      {
+        label: 'Юг и Северный Кавказ',
+        ozon: [5, 8],
+        sdek: [5, 8],
+        post: [7, 12],
+        regions: [
+          'Краснодарский край',
+          'Ставропольский край',
+          'Ростовская область',
+          'Волгоградская область',
+          'Астраханская область',
+          'Республика Крым',
+          'Севастополь',
+          'Республика Адыгея',
+          'Республика Калмыкия',
+          'Республика Дагестан',
+          'Чеченская Республика',
+          'Республика Ингушетия',
+          'Кабардино-Балкарская Республика',
+          'Карачаево-Черкесская Республика',
+          'Республика Северная Осетия — Алания'
+        ]
+      },
+      {
+        label: 'Дальний Восток',
+        ozon: [7, 14],
+        sdek: [7, 14],
+        post: [10, 18],
+        regions: [
+          'Приморский край',
+          'Хабаровский край',
+          'Амурская область',
+          'Сахалинская область',
+          'Магаданская область',
+          'Камчатский край',
+          'Республика Саха (Якутия)',
+          'Еврейская автономная область',
+          'Чукотский автономный округ'
+        ]
+      },
+      {
+        label: 'Новые регионы',
+        ozon: [8, 16],
+        sdek: [7, 14],
+        post: [10, 18],
+        regions: [
+          'Донецкая Народная Республика',
+          'Луганская Народная Республика',
+          'Запорожская область',
+          'Херсонская область'
+        ]
+      }
+    ];
+
+    const regionSelect = document.getElementById('region');
+    const regionIndex = new Map();
+
+    REGION_GROUPS.forEach((group) => {
+      const og = document.createElement('optgroup');
+      og.label = group.label;
+      group.regions.forEach((name) => {
+        const opt = document.createElement('option');
+        opt.value = name;
+        opt.textContent = name;
+        og.appendChild(opt);
+        regionIndex.set(name, { group });
+      });
+      regionSelect.appendChild(og);
+    });
+
+    let currentMethod = 'ozon';
+    const METHOD_LABELS = {
+      ozon: {
+        name: 'Ozon',
+        long: 'Ozon Доставка / ПВЗ или курьер',
+        ext: 'https://docs.ozon.ru/common/dostavka/stoimost-dostavki/',
+        extLabel: 'Стоимость на сайте Ozon'
+      },
+      sdek: {
+        name: 'СДЭК',
+        long: 'СДЭК / до пункта выдачи или курьером',
+        ext: 'https://www.cdek.ru/ru/calculate',
+        extLabel: 'Калькулятор СДЭК'
+      },
+      post: {
+        name: 'Почта России',
+        long: 'Почта России / до ближайшего отделения',
+        ext: 'https://www.pochta.ru/shipment?type=PARCEL',
+        extLabel: 'Калькулятор Почты России'
+      }
+    };
+    const methodButtons = document.querySelectorAll('.method-toggle button');
+    methodButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentMethod = btn.dataset.method;
+        methodButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        renderResult();
+      });
+    });
+
+    const resultLabel = document.querySelector('.result-label');
+    const resultRegion = document.getElementById('result-region');
+    const resultDays = document.getElementById('result-days');
+    const resultDaysUnit = document.getElementById('result-days-unit');
+    const resultMethod = document.getElementById('result-method');
+    const resultCost = document.getElementById('result-cost');
+    const resultCostNote = document.getElementById('result-cost-note');
+    const resultCta = document.getElementById('result-cta');
+    const resultExt = document.getElementById('result-ext');
+
+    function pluralDays(n) {
+      const mod10 = n % 10;
+      const mod100 = n % 100;
+      if (mod10 === 1 && mod100 !== 11) return 'день';
+      if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return 'дня';
+      return 'дней';
+    }
+
+    function setContactCta(text) {
+      resultCta.textContent = text;
+      resultCta.insertAdjacentHTML('beforeend', ' <span>→</span>');
+      resultCta.href = 'https://vk.me/viki_women_style89';
+      resultCta.target = '_blank';
+      resultCta.rel = 'noopener';
+    }
+
+    function setExtLink(method) {
+      const cfg = METHOD_LABELS[method];
+      resultExt.hidden = false;
+      resultExt.href = cfg.ext;
+      resultExt.innerHTML = cfg.extLabel + ' <span>↗</span>';
+    }
+
+    function renderResult() {
+      const name = regionSelect.value;
+      if (!name || !regionIndex.has(name)) {
+        resultLabel.textContent = 'Ваш расчёт';
+        resultRegion.textContent = 'Выберите регион';
+        resultDays.textContent = '—';
+        resultDaysUnit.textContent = 'дней';
+        resultMethod.textContent = METHOD_LABELS[currentMethod].long;
+        resultCost.textContent = 'По тарифу ' + METHOD_LABELS[currentMethod].name;
+        resultCostNote.textContent = 'Выберите регион и способ получения — покажем срок. Стоимость подтвердим в переписке.';
+        setExtLink(currentMethod);
+        setContactCta('Уточнить стоимость');
+        return;
+      }
+
+      const { group } = regionIndex.get(name);
+
+      if (group.pickup) {
+        resultLabel.textContent = 'Ваш расчёт';
+        resultRegion.textContent = name;
+        resultDays.textContent = '0–1';
+        resultDaysUnit.textContent = 'день';
+        resultMethod.textContent = 'Самовывоз / ТЦ «NAZCA», 2 этаж';
+        resultCost.textContent = 'Бесплатно';
+        resultCostNote.textContent = 'Ноябрьск, ул. Советская, 18А. Ежедневно до 19:00.';
+        resultExt.hidden = true;
+        resultCta.textContent = 'Открыть адрес на карте';
+        resultCta.insertAdjacentHTML('beforeend', ' <span>→</span>');
+        resultCta.href = 'https://yandex.ru/maps/?text=%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%2C%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2018%D0%90%2C%20NAZCA';
+        resultCta.target = '_blank';
+        resultCta.rel = 'noopener';
+        return;
+      }
+
+      const [min, max] = group[currentMethod];
+      resultLabel.textContent = 'Ориентировочный срок';
+      resultRegion.textContent = name;
+      resultDays.textContent = min + '–' + max;
+      resultDaysUnit.textContent = pluralDays(max);
+      resultMethod.textContent = METHOD_LABELS[currentMethod].long;
+      resultCost.textContent = 'По тарифу ' + METHOD_LABELS[currentMethod].name;
+      resultCostNote.textContent = 'Точную сумму назовём во ВКонтакте: она зависит от города, веса и выбранного тарифа.';
+      setExtLink(currentMethod);
+      setContactCta('Уточнить стоимость');
+    }
+
+    document.getElementById('calc-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!regionSelect.value) {
+        regionSelect.focus();
+        resultLabel.textContent = 'Нужен регион';
+        resultRegion.textContent = 'Сначала выберите регион получения';
+        setContactCta('Написать во ВКонтакте');
+        return;
+      }
+      renderResult();
+      document.querySelector('.calc-result').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    regionSelect.addEventListener('change', renderResult);
+
+    // Fullscreen menu
+    const menu = document.getElementById('menu');
+    const menuTrigger = document.querySelector('.menu-trigger');
+    const menuClose = document.querySelector('.menu-close');
+
+    function setMenu(open) {
+      menu.classList.toggle('open', open);
+      menu.setAttribute('aria-hidden', String(!open));
+      menuTrigger.setAttribute('aria-expanded', String(open));
+      document.body.classList.toggle('menu-open', open);
+    }
+
+    menuTrigger.addEventListener('click', () => setMenu(true));
+    menuClose.addEventListener('click', () => setMenu(false));
+    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.classList.contains('open')) setMenu(false);
+    });
+
+    // Hero video
+    const heroVideo = document.getElementById('hero-video');
+    const mediaToggle = document.getElementById('media-toggle');
+    if (heroVideo && mediaToggle) {
+      const syncVideoState = () => {
+        const playing = !heroVideo.paused && !heroVideo.ended;
+        mediaToggle.textContent = playing ? 'Пауза' : 'Смотреть';
+        mediaToggle.setAttribute('aria-label', playing ? 'Остановить видео' : 'Воспроизвести видео');
+      };
+      heroVideo.addEventListener('play', syncVideoState);
+      heroVideo.addEventListener('pause', syncVideoState);
+      mediaToggle.addEventListener('click', () => {
+        if (heroVideo.paused) {
+          heroVideo.play().catch(() => {});
+        } else {
+          heroVideo.pause();
+        }
+      });
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        heroVideo.pause();
+      } else {
+        const attempt = heroVideo.play();
+        if (attempt && typeof attempt.catch === 'function') {
+          attempt.catch(() => syncVideoState());
+        }
+      }
+      syncVideoState();
+    }
+
+    // Reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+      revealEls.forEach((el) => io.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add('in'));
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderResult();
+  </script>
+</body>
+</html>
